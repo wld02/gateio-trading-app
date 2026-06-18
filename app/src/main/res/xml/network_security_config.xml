@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    
+    <domain-config>
+        <!-- Gate.io API 域名 -->
+        <domain includeSubdomains="true">api.gateio.ws</domain>
+        <domain includeSubdomains="true">gate.io</domain>
+        <domain includeSubdomains="true">www.gate.io</domain>
+        
+        <!-- 强制使用 HTTPS -->
+        <pin-set>
+            <!-- Let's Encrypt Authority X3 -->
+            <pin digest="SHA-256">7Jjd3sWI5izoeKbFkvFVp5pn+7Kq2U4WkHMf0pcC0ps=</pin>
+            <!-- Let's Encrypt Authority X4 -->
+            <pin digest="SHA-256">dYZ4TxxrOTDWzhwa80EXgPcR+pbNFWq3RScazcYvkWM=</pin>
+            <!-- ISRG Root X1 -->
+            <pin digest="SHA-256">C5+lpZ7tcVwmwQIMrNEKyMgCE+RU8GgZOLq05qkmvdQ=</pin>
+        </pin-set>
+        
+        <!-- 证书固定失败时的处理 -->
+        <pin-set-expiration>2026-12-31</pin-set-expiration>
+    </domain-config>
+</network-security-config>

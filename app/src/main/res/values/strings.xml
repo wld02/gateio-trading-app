@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gate.io 交易 APP</string>
+    <string-array name="order_types">
+        <item>限价单</item>
+        <item>市价单</item>
+    </string-array>
+</resources>
